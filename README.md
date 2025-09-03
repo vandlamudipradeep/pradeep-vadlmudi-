@@ -1,16 +1,14 @@
 # pradeep-vadlmudi-
 # 👋 Hi, I'm Pradeep!
 
-
-Hi 👋, I'm Sai Eswar
 A passionate web developer from India
 
 
-eswar7981
 
-✉️ How to reach me: eswarsatyavarapu7981@gmail.com
 
-🔎 LinkedIn: http://linkedin.com/in/sai-eswar-satyavarapu-2952ab203
+✉️ How to reach me: vadlmudipradeep2000@gmail.com
+
+
 
 Programming Languages:
 JavaScript javascript
